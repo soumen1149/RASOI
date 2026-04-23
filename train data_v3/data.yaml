@@ -1,0 +1,68 @@
+names:
+- Bhindi Masala
+- Paneer Curry
+- Chutney
+- Bread
+- Poha
+- Soup
+- Aloo Beans
+- Lauki Masala
+- Egg Bhurji
+- Chicken Curry
+- Cake
+- Curd
+- Gobhi Sabji
+- Dum Aloo
+- Bhaji
+- Chilli Potato
+- Karela Sabji
+- Chapati
+- Tea
+- Achar
+- Besan Chilla
+- Sandwich
+- Bhatura
+- Upma
+- Aloo Sabji
+- Biryani
+- Halwa
+- Palak Paneer
+- Chaat
+- Idli
+- Mysore Pak
+- Raita
+- Vada
+- Omelette
+- Pakora
+- Gulab Jamun
+- Fried Rice
+- Noodles
+- Salad
+- White Rice
+- Mysore Bonda
+- Poori
+- Malpua
+- Rasam
+- Phirni
+- Uttapam
+- Khichdi
+- Paratha
+- Apple
+- Dal
+- Pulao
+- Naan
+- Aloo Palak
+- Aloo Matar
+- Gajar Ka Halwa
+- Sauce
+- Kheer
+- Laddu
+- Palak Corn
+- Baigan Sabji
+- Juice
+- Lemon Rice
+- Papad
+nc: 63
+train: /home/soumen/RASOI/train data_v3/train/images
+val: /home/soumen/RASOI/train data_v3/val/images
+test: /home/soumen/RASOI/train data_v3/test/images

@@ -1,0 +1,130 @@
+nc: 125
+names:
+- Bhindi Masala
+- Paneer Curry
+- Chutney
+- Bread
+- Poha
+- Soup
+- Aloo Beans
+- Lauki Masala
+- Egg Bhurji
+- Chicken Curry
+- Cake
+- Curd
+- Gobhi Sabji
+- Dum Aloo
+- Bhaji
+- Chilli Potato
+- Karela Sabji
+- Chapati
+- Tea
+- Achar
+- Besan Chilla
+- Sandwich
+- Bhatura
+- Upma
+- Aloo Sabji
+- Biryani
+- Halwa
+- Palak Paneer
+- Chaat
+- Idli
+- Mysore Pak
+- Raita
+- Vada
+- Omelette
+- Pakora
+- Gulab Jamun
+- Fried Rice
+- Noodles
+- Salad
+- White Rice
+- Mysore Bonda
+- Poori
+- Malpua
+- Rasam
+- Phirni
+- Uttapam
+- Khichdi
+- Paratha
+- Apple
+- Dal
+- Pulao
+- Naan
+- Aloo Palak
+- Aloo Matar
+- Gajar Ka Halwa
+- Sauce
+- Kheer
+- Laddu
+- Palak Corn
+- Baigan Sabji
+- Juice
+- Lemon Rice
+- Papad
+- Internal_Node_63
+- Internal_Node_64
+- Internal_Node_65
+- Internal_Node_66
+- Internal_Node_67
+- Internal_Node_68
+- Internal_Node_69
+- Internal_Node_70
+- Internal_Node_71
+- Internal_Node_72
+- Internal_Node_73
+- Internal_Node_74
+- Internal_Node_75
+- Internal_Node_76
+- Internal_Node_77
+- Internal_Node_78
+- Internal_Node_79
+- Internal_Node_80
+- Internal_Node_81
+- Internal_Node_82
+- Internal_Node_83
+- Internal_Node_84
+- Internal_Node_85
+- Internal_Node_86
+- Internal_Node_87
+- Internal_Node_88
+- Internal_Node_89
+- Internal_Node_90
+- Internal_Node_91
+- Internal_Node_92
+- Internal_Node_93
+- Internal_Node_94
+- Internal_Node_95
+- Internal_Node_96
+- Internal_Node_97
+- Internal_Node_98
+- Internal_Node_99
+- Internal_Node_100
+- Internal_Node_101
+- Internal_Node_102
+- Internal_Node_103
+- Internal_Node_104
+- Internal_Node_105
+- Internal_Node_106
+- Internal_Node_107
+- Internal_Node_108
+- Internal_Node_109
+- Internal_Node_110
+- Internal_Node_111
+- Internal_Node_112
+- Internal_Node_113
+- Internal_Node_114
+- Internal_Node_115
+- Internal_Node_116
+- Internal_Node_117
+- Internal_Node_118
+- Internal_Node_119
+- Internal_Node_120
+- Internal_Node_121
+- Internal_Node_122
+- Internal_Node_123
+- Internal_Node_124
+train: /home/soumen/RASOI_v2/train data_v3/train/images
+val: /home/soumen/RASOI_v2/train data_v3/val/images
+test: /home/soumen/RASOI_v2/train data_v3/test/images
